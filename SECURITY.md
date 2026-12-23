@@ -5,7 +5,7 @@
 If you discover a security issue in any skill, please report it responsibly:
 
 1. **Do not** open a public issue
-2. Use [GitHub Security Advisories](https://github.com/lewiswigmore/agent-skills/security/advisories/new) to report privately
+2. Use [GitHub Security Advisories](https://github.com/lew155s/agent-skills/security/advisories/new) to report privately
 3. Or email the maintainer directly
 
 We aim to respond within 48 hours and will credit reporters in the fix.
