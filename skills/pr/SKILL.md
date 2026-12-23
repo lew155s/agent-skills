@@ -3,7 +3,7 @@ name: pr
 description: "Create and update GitHub pull requests with concise descriptions, accurate titles, optional Mermaid change diagrams, and linked-issue status synchronization."
 license: MIT
 metadata:
-  author: lewiswigmore
+  author: lew155s
 ---
 
 # Pull request workflow
